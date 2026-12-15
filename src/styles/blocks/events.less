@@ -122,3 +122,47 @@
         }
     }
 }
+
+.pricing-table {
+    table {
+        min-width: 530px;
+    }
+
+    th, td {
+        border: 0;
+        border-bottom: 1px solid #ccc;
+        border-right: 1px solid #ccc;
+        padding: 14px 12px;
+        background: transparent;
+
+        &:last-child {
+            border-right: 0;
+        }
+    }
+
+    thead th {
+        width: 22%;
+        padding: 30px 12px;
+        font-weight: 600;
+    }
+
+    tbody th {
+        width: 30%;
+        text-align: left;
+        font-weight: 400;
+    }
+
+    tbody tr:nth-child(odd) {
+        background: fade(@black, 5%);
+    }
+
+    &__check {
+        display: inline-grid;
+        place-items: center;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        background: @black;
+        color: #fff;
+    }
+}

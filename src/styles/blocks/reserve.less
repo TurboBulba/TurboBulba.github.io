@@ -242,3 +242,141 @@
         }
     }
 }
+
+.booking-block {
+    h2, h3 {
+        font-size: 18px;
+    }
+
+    .booking-layout {
+        grid-template-columns: minmax(160px, 30%) minmax(0, 1fr);
+        gap: 44px;
+    }
+
+    .booking-tickets {
+        grid-area: 2 / 1;
+    }
+
+    .booking-tickets button {
+        width: 100%;
+        margin-top: 16px;
+    }
+
+    .booking-tickets button:disabled {
+        opacity: 0.55;
+        cursor: default;
+    }
+
+    @media (max-width: 700px) {
+        .booking-layout {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 24px;
+        }
+
+        .booking-tickets {
+            grid-area: auto;
+        }
+    }
+}
+
+.booking-tables-list label:has(input:disabled) {
+    color: #777;
+    cursor: default;
+}
+
+.booking-legend {
+    justify-self: end;
+
+    ul {
+        margin: 0 0 20px;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 8px;
+    }
+
+    &__mark {
+        width: 16px;
+        height: 16px;
+        background: @black;
+
+        &--red {
+            background: @red;
+        }
+
+        &--available {
+            border: 1px solid @black;
+            border-radius: 50%;
+            background: transparent;
+        }
+
+        &--reserved {
+            border-radius: 50%;
+            background: #bbb;
+        }
+    }
+
+    @media (max-width: 700px) {
+        justify-self: start;
+    }
+}
+
+.booking-block .booking-grid__table:not(.booking-grid__table--5) {
+    background: transparent;
+    color: @black;
+}
+
+.booking-block:has([name="table_1"]:checked) .booking-grid__table--1 {
+    background: @red;
+    color: #fff;
+}
+
+.booking-block:has([name="table_2"]:checked) .booking-grid__table--2 {
+    background: @black;
+    color: #fff;
+}
+
+.booking-block:has([name="table_3"]:checked) .booking-grid__table--3 {
+    background: @black;
+    color: #fff;
+}
+
+.booking-block:has([name="table_4"]:checked) .booking-grid__table--4 {
+    background: @red;
+    color: #fff;
+}
+
+.booking-block:has([name="table_6"]:checked) .booking-grid__table--6 {
+    background: @black;
+    color: #fff;
+}
+
+.booking-block:has([name="table_7"]:checked) .booking-grid__table--7 {
+    background: @red;
+    color: #fff;
+}
+
+.booking-block:has([name="table_8"]:checked) .booking-grid__table--8 {
+    background: @red;
+    color: #fff;
+}
+
+.booking-block:has([name="table_9"]:checked) .booking-grid__table--9 {
+    background: @red;
+    color: #fff;
+}
+
+.booking-block:has([name="table_10"]:checked) .booking-grid__table--10 {
+    background: @black;
+    color: #fff;
+}
+
+.booking-block:has([name="table_11"]:checked) .booking-grid__table--11 {
+    background: @black;
+    color: #fff;
+}

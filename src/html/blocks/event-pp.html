@@ -1,0 +1,57 @@
+<dialog class="pp" id="eventPP" aria-labelledby="event-pp-title">
+    <button class="pp__close" type="button" data-close-popup aria-label="Закрыть">×</button>
+    <h2 class="pp__title" id="event-pp-title">Заполните форму<br>и мы подберем площадку</h2>
+
+    <form class="pp__form" method="dialog">
+        <div class="pp__fields">
+            <fieldset>
+                <legend>Формат мероприятия:</legend>
+                <label class="pp__choice"><input type="radio" name="format" value="seminar"> Мастер-класс/семинар</label>
+                <label class="pp__choice"><input type="radio" name="format" value="concert" checked> Концерт/выступление</label>
+                <label class="pp__choice"><input type="radio" name="format" value="exhibition"> Выставка/показ</label>
+                <label class="pp__choice"><input type="radio" name="format" value="other"> Другое</label>
+            </fieldset>
+
+            <div class="pp__details">
+                <label class="pp__field"><strong>Планируемое количество посетителей:</strong>
+                    <select name="visitors">
+                        <option value="20">до 20 человек</option>
+                        <option value="50">от 20 до 50 человек</option>
+                        <option value="100">от 50 до 100 человек</option>
+                        <option value="more">более 100 человек</option>
+                    </select>
+                </label>
+
+                <fieldset>
+                    <legend>Дата проведения:</legend>
+                    <div class="pp__date">
+                        <input type="text" name="day" aria-label="День" placeholder="ДД" inputmode="numeric" pattern="0?[1-9]|[12][0-9]|3[01]" maxlength="2">
+                        <input type="text" name="month" aria-label="Месяц" placeholder="ММ" inputmode="numeric" pattern="0?[1-9]|1[0-2]" maxlength="2">
+                        <input type="text" name="year" aria-label="Год" placeholder="ГГГГ" inputmode="numeric" pattern="[0-9]{4}" maxlength="4">
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+
+        <fieldset>
+            <legend>Контактные данные:</legend>
+            <div class="pp__fields">
+                <label class="pp__field">Имя* <input name="name" placeholder="Имя" autocomplete="given-name" required></label>
+                <label class="pp__field">Фамилия* <input name="surname" placeholder="Фамилия" autocomplete="family-name" required></label>
+                <label class="pp__field">Телефон* <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" required></label>
+                <label class="pp__field">Email* <input type="email" name="email" placeholder="Email" autocomplete="email" required></label>
+            </div>
+        </fieldset>
+
+        <label class="pp__field"><strong>Есть пожелания? Напишите нам:</strong>
+            <textarea name="message" rows="6"></textarea>
+        </label>
+        <label class="pp__choice"><input type="checkbox" name="consent" required> Я соглашаюсь с пользовательским соглашением и с политикой использования персональных данных</label>
+
+        <div class="pp__fields">
+            <button type="submit" class="btn-outline">Отправить</button>
+            <button type="button" class="pp__cancel" data-close-popup>Закрыть</button>
+        </div>
+        <p class="form-status" role="status" hidden></p>
+    </form>
+</dialog>

@@ -2,6 +2,7 @@
 <html lang="ru">
 @@include('blocks/head.html', {"title": "Мероприятия — LENNI ART"})
 <body>
+    @@include('blocks/event-pp.html')
 
     @@include('blocks/page-header.html', {"eventsClass": "active", "aboutClass": ""})
 
@@ -72,58 +73,76 @@
                 ])
         </section>
 
-        <h2 class="section-title">Дополнительные услуги</h2>
+        <h2 class="section-title" id="services-title">Дополнительные услуги</h2>
 
         <section class="services-text">
             <p>Перед запуском проекта мы подготавливаем подробную смету и согласуем её с клиентом.</p>
         </section>
 
         <section class="pricing-table">
-            <table>
+            <table aria-labelledby="services-title">
                 <thead>
                     <tr>
                         <th></th>
-                        <th>ТАРИФ «LIGHT»</th>
-                        <th>ТАРИФ «PROMO»</th>
-                        <th>ТАРИФ «ALL STARS»</th>
+                        <th scope="col">ТАРИФ «LIGHT»</th>
+                        <th scope="col">ТАРИФ «PROMO»</th>
+                        <th scope="col">ТАРИФ «ALL STARS»</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Стоимость за час</td>
+                        <th scope="row">Стоимость за час</th>
                         <td>1 000 ₽</td>
                         <td>3 000 ₽</td>
                         <td>от 6 000 ₽</td>
                     </tr>
                     <tr>
-                        <td>Ведущий мероприятия</td>
-                        <td></td>
-                        <td>✓</td>
-                        <td>✓</td>
+                        <th scope="row">Ведущий мероприятия</th>
+                        <td aria-label="Не включено"></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
                     </tr>
                     <tr>
-                        <td>Фотосъемка</td>
-                        <td>✓</td>
-                        <td>✓</td>
-                        <td>✓</td>
+                        <th scope="row">Фотосъемка</th>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
                     </tr>
                     <tr>
-                        <td>Видеосъемка</td>
-                        <td></td>
-                        <td></td>
-                        <td>✓</td>
+                        <th scope="row">Видеосъемка</th>
+                        <td aria-label="Не включено"></td>
+                        <td aria-label="Не включено"></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
                     </tr>
                     <tr>
-                        <td>Организация питания</td>
-                        <td></td>
-                        <td>✓</td>
-                        <td>✓</td>
+                        <th scope="row">Организация питания</th>
+                        <td aria-label="Не включено"></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
                     </tr>
                     <tr>
-                        <td>Декор</td>
-                        <td></td>
-                        <td></td>
-                        <td>✓</td>
+                        <th scope="row">Декор</th>
+                        <td aria-label="Не включено"></td>
+                        <td aria-label="Не включено"></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Звуковое сопровождение</th>
+                        <td aria-label="Не включено"></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Дополнительное освещение</th>
+                        <td aria-label="Не включено"></td>
+                        <td aria-label="Не включено"></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Клининг</th>
+                        <td aria-label="Не включено"></td>
+                        <td aria-label="Не включено"></td>
+                        <td><span class="pricing-table__check" role="img" aria-label="Включено">✓</span></td>
                     </tr>
                 </tbody>
             </table>
@@ -132,7 +151,7 @@
         <section class="cta-block">
             <p class="cta-block__title">Я ХОЧУ:</p>
             <div class="cta-block__buttons">
-                <button class="btn-red">Провести мероприятие</button>
+                <button class="btn-red" type="button" data-open-popup>Провести мероприятие</button>
                 <button class="btn-outline">Стать арендатором</button>
             </div>
         </section>
@@ -156,5 +175,6 @@
 
     @@include('blocks/page-footer.html', {"compact": false})
 
+    <script src="scripts/forms.min.js" defer></script>
 </body>
 </html>
