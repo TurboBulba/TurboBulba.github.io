@@ -1,28 +1,9 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="images/logo.png">
-    <link rel="stylesheet" href="styles/styles.css">
-    <title>LENNI ART</title>
-</head>
+@@include('blocks/head.html', {"title": "LENNI ART"})
 <body>
 
-    <header class="page-header">
-        <div class="page-header__inner">
-            <a class="page-header__logo" href="index.html" aria-label="LENNI ART — главная">
-                <img src="images/logo.png" width="202" height="147" alt="">
-            </a>
-            <nav class="page-header__nav" aria-label="Основная навигация">
-                <a href="events.html">Мероприятия</a>
-                <a href="#">Блог</a>
-                <a href="index.html" class="active">О нас</a>
-                <a href="#">Контакты</a>
-            </nav>
-            <button class="page-header__btn" type="button">Войти</button>
-        </div>
-    </header>
+    @@include('blocks/page-header.html', {"eventsClass": "", "aboutClass": "active"})
 
     <main class="page-main">
 
@@ -32,7 +13,7 @@
             <h2 class="page-hero__slogan">Для людей, горящих сердцем и делом<br>Место для настоящего</h2>
         </section>
 
-        <section class="page-about">
+        <section class="page-about" id="about">
             <h2 class="page-about__title">Проект «Millennials»</h2>
             <p class="page-about__text">
                 Вдохновлен молодыми идейными людьми, увлеченными творчеством, эмоциями и желанием сделать мир лучше, проявить себя. У них есть талант и стремление, у нас возможность помочь им воплотить их мечту в реальность.
@@ -51,19 +32,9 @@
             </article>
         </section>
 
-        <section class="page-blog">
-            <article class="blog-card">
-                <h3 class="blog-card__title">Фотосессия в стенах Театра драмы</h3>
-            </article>
-            <article class="blog-card">
-                <h3 class="blog-card__title">Выставка VR в Томске</h3>
-            </article>
-            <article class="blog-card">
-                <h3 class="blog-card__title">Rocking radio в заброшенном ангаре</h3>
-            </article>
-        </section>
+        @@include('blocks/blog-listing.html', {"class": "home__listing"})
 
-        <section class="page-contacts">
+        <section class="page-contacts" id="contacts">
             <ul class="page-contacts__list">
                 <li class="page-contacts__item">Томск, Красноармейская 146</li>
                 <li class="page-contacts__item">Отдел аренды</li>
@@ -73,9 +44,7 @@
         </section>
     </main>
 
-    <footer class="page-footer">
-        <p class="page-footer__text">© 2026 LENNI</p>
-    </footer>
+    @@include('blocks/page-footer.html', {"compact": true})
 
 </body>
 </html>

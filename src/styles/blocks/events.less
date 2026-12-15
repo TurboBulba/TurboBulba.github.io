@@ -1,0 +1,124 @@
+.services-text {
+    max-width: 1334px;
+    margin: 0 auto 40px;
+    padding: 0 40px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.pricing-table {
+    max-width: 1334px;
+    margin: 0 auto 40px;
+    padding: 0 40px;
+}
+
+.pricing-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pricing-table th, .pricing-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.pricing-table th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+}
+
+.pricing-table td:first-child {
+    text-align: left;
+}
+
+.info-blocks {
+    max-width: 1334px;
+    margin: 0 auto 60px;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: center;
+}
+
+.info-block__icon {
+    background-color: @dark;
+    color: @red;
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.info-block h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.info-block p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.events-breadcrumb {
+    max-width: 1414px;
+    margin: 40px auto 0;
+    padding: 0 40px;
+    font: 400 14px/20px Arial, sans-serif;
+}
+
+.events-breadcrumb a, .events-grid .event-card__title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.events-breadcrumb a:hover, .event-card__title a:hover {
+    color: @accent;
+    text-decoration: underline;
+}
+
+.cta-block {
+    text-align: center;
+    margin: 40px 0;
+
+    &__title {
+        font-size: 16px;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+
+    &__buttons {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 700px) {
+    .events-breadcrumb {
+        margin-top: 24px;
+        padding: 0 20px;
+    }
+
+    .pricing-table {
+        overflow-x: auto;
+    }
+
+    .info-blocks {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cta-block {
+        &__buttons {
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+    }
+}

@@ -1,0 +1,25 @@
+<footer class="page-footer">
+    @@if (!compact) {
+    <div class="footer-inner">
+        <div class="footer-left">
+            <p><strong>Календарь мероприятий</strong></p>
+            <p><a href="#" style="color: #b22222;">Провести мероприятие</a></p>
+            <p><a href="#">Стать арендатором</a></p>
+            <p><a href="#">Наши проекты</a></p>
+            <p><a href="#">Контакты</a></p>
+        </div>
+        <div class="footer-right">
+            <p>Подпишись и будь в курсе происходящего</p>
+            <input type="email" placeholder="Email" style="padding: 8px; border: 1px solid #ccc;">
+            <button style="background: #1a1a1a; color: #fff; border: none; padding: 8px 15px;">Подписаться</button>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© Millennials 2025</p>
+        <p>Политика конфиденциальности &nbsp;&nbsp; Cookies</p>
+    </div>
+    }
+    @@if (compact) {
+        <p class="page-footer__text">© 2026 LENNI</p>
+    }
+</footer>

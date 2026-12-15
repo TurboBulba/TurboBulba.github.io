@@ -1,28 +1,9 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="images/logo.png">
-    <link rel="stylesheet" href="styles/styles.css">
-    <title>Вечер | The Best of Sade — LENNI ART</title>
-</head>
+@@include('blocks/head.html', {"title": "Вечер | The Best of Sade — LENNI ART"})
 <body>
 
-    <header class="page-header">
-        <div class="page-header__inner">
-            <a class="page-header__logo" href="index.html" aria-label="LENNI ART — главная">
-                <img src="images/logo.png" width="202" height="147" alt="">
-            </a>
-            <nav class="page-header__nav" aria-label="Основная навигация">
-                <a href="events.html" class="active">Мероприятия</a>
-                <a href="#">Блог</a>
-                <a href="index.html">О нас</a>
-                <a href="#">Контакты</a>
-            </nav>
-            <button class="page-header__btn" type="button">Войти</button>
-        </div>
-    </header>
+    @@include('blocks/page-header.html', {"eventsClass": "active", "aboutClass": ""})
 
     <main class="page-main">
 
@@ -92,26 +73,7 @@
 
     </main>
 
-    <footer class="page-footer">
-        <div class="footer-inner">
-            <div class="footer-left">
-                <p><strong>Календарь мероприятий</strong></p>
-                <p><a href="#" style="color: #b22222;">Провести мероприятие</a></p>
-                <p><a href="#">Стать арендатором</a></p>
-                <p><a href="#">Наши проекты</a></p>
-                <p><a href="#">Контакты</a></p>
-            </div>
-            <div class="footer-right">
-                <p>Подпишись и будь в курсе происходящего</p>
-                <input type="email" placeholder="Email" style="padding: 8px; border: 1px solid #ccc;">
-                <button style="background: #1a1a1a; color: #fff; border: none; padding: 8px 15px;">Подписаться</button>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>© Millennials 2025</p>
-            <p>Политика конфиденциальности &nbsp;&nbsp; Cookies</p>
-        </div>
-    </footer>
+    @@include('blocks/page-footer.html', {"compact": false})
 
 </body>
 </html>

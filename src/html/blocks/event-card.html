@@ -1,0 +1,11 @@
+<article class="event-card">
+    <picture class="event-card__picture">
+        <img class="event-card__img" src="@@img" width="406" height="434" alt="@@alt">
+    </picture>
+    <h3 class="event-card__title">
+        @@if (href) {<a href="@@href">@@title</a>}
+        @@if (!href) {@@title}
+    </h3>
+    <p class="event-card__desc">@@descr</p>
+    <time class="event-card__date" datetime="@@datetime">@@time</time>
+</article>

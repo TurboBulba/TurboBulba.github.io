@@ -1,0 +1,23 @@
+.section-title {
+    width: min(624px, calc(100% - 40px));
+    margin: 140px auto 150px;
+    padding: 8px 20px;
+    background-color: @black;
+    color: #fff;
+    font: 400 36px/46px Georgia, 'Times New Roman', serif;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+h2.section-title {
+    margin: 120px auto 148px;
+    font-size: 22px;
+}
+
+@media (max-width: 700px) {
+    .section-title, h2.section-title {
+        margin: 48px auto;
+        font-size: 21px;
+        line-height: 30px;
+    }
+}

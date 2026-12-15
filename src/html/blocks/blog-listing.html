@@ -1,0 +1,35 @@
+<section class="listing @@class" id="blog" aria-labelledby="blog-title">
+    <h2 class="section-title listing__title" id="blog-title">Блог</h2>
+    <div class="listing__article-list">
+        @@loop('article-card.html', [
+                {
+                    "id": "theatre",
+                    "img": "assets/images/blog/theatre.jpg",
+                    "alt": "Модель на сцене театра",
+                    "title": "Фотосессия в стенах Театра драмы",
+                    "descr": "Организовывая фотосессию для локального бренда одежды, мы смогли воплотить все пожелания заказчика и у нас получилась отличная работа. Смотрите, как это было.",
+                    "time": "26.11.2026",
+                    "datetime": "2026-11-26"
+                },
+                {
+                    "id": "vr",
+                    "img": "assets/images/blog/vr.jpg",
+                    "alt": "Посетители в очках виртуальной реальности",
+                    "title": "Выставка VR в Томске",
+                    "descr": "Клуб виртуальной реальности — это другие миры, яркие эмоции и новый опыт. Мы предоставляем нашим клиентам лучший игровой VR-опыт в Томске.",
+                    "time": "05.11.2026",
+                    "datetime": "2026-11-05"
+                },
+                {
+                    "id": "rocking-radio",
+                    "img": "assets/images/blog/rocking-radio.jpg",
+                    "alt": "Силуэт исполнителя в дыму",
+                    "title": "Rocking radio в заброшенном ангаре",
+                    "descr": "15 электрогенераторов, километры проводов и пару тонн света. Всё это для того, чтобы организовать лучшую вечеринку года для ребят из Новосибирска.",
+                    "time": "01.11.2026",
+                    "datetime": "2026-11-01"
+                }
+            ])
+    </div>
+    <a class="listing__link" href="#blog">Смотреть все</a>
+</section>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+@@include('blocks/head.html', {"title": "Мероприятия — LENNI ART"})
+<body>
+
+    @@include('blocks/page-header.html', {"eventsClass": "active", "aboutClass": ""})
+
+    <main class="page-main">
+
+        <nav class="events-breadcrumb" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a> / <span aria-current="page">Мероприятия</span>
+        </nav>
+
+        <h1 class="section-title" id="events-title">Мероприятия</h1>
+
+        <section class="events-grid listing" aria-labelledby="events-title">
+            @@loop('blocks/event-card.html', [
+                    {
+                        "img": "assets/images/events/event-nirvana.jpg",
+                        "alt": "Nirvana — обложка мероприятия",
+                        "title": "Собираемся и слушаем альбом Nirvana. Nirvana",
+                        "href": "",
+                        "descr": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.",
+                        "time": "07.12.2026 | начало 18:00",
+                        "datetime": "2026-12-07T18:00"
+                    },
+                    {
+                        "img": "assets/images/events/event-podcast.jpg",
+                        "alt": "Обложка подкаста Stuff You Should Know",
+                        "title": "Есть тема, нужно обсудить с HowStuffWorks",
+                        "href": "",
+                        "descr": "Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.",
+                        "time": "14.12.2026 | начало 18:30",
+                        "datetime": "2026-12-14T18:30"
+                    },
+                    {
+                        "img": "assets/images/events/event-sade.jpg",
+                        "alt": "Портрет Sade",
+                        "title": "Вечер | The Best of Sade",
+                        "href": "event.html",
+                        "descr": "Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.",
+                        "time": "16.12.2026 | начало 20:00",
+                        "datetime": "2026-12-16T20:00"
+                    },
+                    {
+                        "img": "assets/images/events/event-exhibition.jpg",
+                        "alt": "Выставка в красном зале",
+                        "title": "Выставка Малевича в Томске",
+                        "href": "",
+                        "descr": "Это будет самая полная выставка с 1988 года, того времени, когда впервые заговорили о Малевиче. Экспозиция займёт два этажа павильона.",
+                        "time": "23.12.2026 | начало 20:00",
+                        "datetime": "2026-12-23T20:00"
+                    },
+                    {
+                        "img": "assets/images/events/event-photography.jpg",
+                        "alt": "Мастер-класс по студийной съемке",
+                        "title": "Мастер — класс по студийной съемке от Tatler",
+                        "href": "",
+                        "descr": "Фотографы издания расскажут, как им удается создавать потрясающие кадры и что может испортить весь процесс.",
+                        "time": "25.12.2026 | начало 13:00",
+                        "datetime": "2026-12-25T13:00"
+                    },
+                    {
+                        "img": "assets/images/events/event-hatters.jpg",
+                        "alt": "Концерт The Hatters",
+                        "title": "Повеселимся на славу на концерте The Hatters",
+                        "href": "",
+                        "descr": "Российская джипси-фолк-рок группа, основанная в 2016 году в Санкт-Петербурге. В основной состав группы входит Юрий Музыченко.",
+                        "time": "27.12.2026 | начало 10:00",
+                        "datetime": "2026-12-27T10:00"
+                    }
+                ])
+        </section>
+
+        <h2 class="section-title">Дополнительные услуги</h2>
+
+        <section class="services-text">
+            <p>Перед запуском проекта мы подготавливаем подробную смету и согласуем её с клиентом.</p>
+        </section>
+
+        <section class="pricing-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>ТАРИФ «LIGHT»</th>
+                        <th>ТАРИФ «PROMO»</th>
+                        <th>ТАРИФ «ALL STARS»</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Стоимость за час</td>
+                        <td>1 000 ₽</td>
+                        <td>3 000 ₽</td>
+                        <td>от 6 000 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Ведущий мероприятия</td>
+                        <td></td>
+                        <td>✓</td>
+                        <td>✓</td>
+                    </tr>
+                    <tr>
+                        <td>Фотосъемка</td>
+                        <td>✓</td>
+                        <td>✓</td>
+                        <td>✓</td>
+                    </tr>
+                    <tr>
+                        <td>Видеосъемка</td>
+                        <td></td>
+                        <td></td>
+                        <td>✓</td>
+                    </tr>
+                    <tr>
+                        <td>Организация питания</td>
+                        <td></td>
+                        <td>✓</td>
+                        <td>✓</td>
+                    </tr>
+                    <tr>
+                        <td>Декор</td>
+                        <td></td>
+                        <td></td>
+                        <td>✓</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="cta-block">
+            <p class="cta-block__title">Я ХОЧУ:</p>
+            <div class="cta-block__buttons">
+                <button class="btn-red">Провести мероприятие</button>
+                <button class="btn-outline">Стать арендатором</button>
+            </div>
+        </section>
+
+        <section class="info-blocks">
+        <div class="info-block">
+            <h3>Цены</h3>
+            <p>Цены носят информационный характер.</p>
+        </div>
+        <div class="info-block">
+            <h3>Контакты</h3>
+            <p>8 (3822) 90-72-56<br>idat@tusur.ru</p>
+        </div>
+        <div class="info-block">
+            <h3>Преимущество</h3>
+            <p>Поможем малому бизнесу и молодым талантам.</p>
+        </div>
+        </section>
+
+    </main>
+
+    @@include('blocks/page-footer.html', {"compact": false})
+
+</body>
+</html>
