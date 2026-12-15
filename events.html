@@ -2,6 +2,8 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="images/logo.png">
     <link rel="stylesheet" href="styles/styles.css">
     <title>Мероприятия — LENNI ART</title>
 </head>
@@ -9,66 +11,72 @@
 
     <header class="page-header">
         <div class="page-header__inner">
-            <div class="page-header__logo"></div>
-            <nav class="page-header__nav">
-                <a href="#" class="active">Мероприятия</a>
+            <a class="page-header__logo" href="index.html" aria-label="LENNI ART — главная">
+                <img src="images/logo.png" width="202" height="147" alt="">
+            </a>
+            <nav class="page-header__nav" aria-label="Основная навигация">
+                <a href="events.html" class="active">Мероприятия</a>
                 <a href="#">Блог</a>
-                <a href="#">О нас</a>
+                <a href="index.html">О нас</a>
                 <a href="#">Контакты</a>
             </nav>
-            <button class="page-header__btn">Войти</button>
+            <button class="page-header__btn" type="button">Войти</button>
         </div>
     </header>
 
     <main class="page-main">
 
-        <h2 class="section-title">МЕРОПРИЯТИЯ</h2>
+        <nav class="events-breadcrumb" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a> / <span aria-current="page">Мероприятия</span>
+        </nav>
+
+        <h1 class="section-title">Мероприятия</h1>
 
         <section class="events-grid">
             <article class="event-card">
-                <div class="event-card__img" style="background-color: #1a1a1a; color: #fff; display: flex; align-items: center; justify-content: center; height: 200px; font-size: 24px;">NIRVANA</div>
-                <h3 class="event-card__title">Собираемся и слушаем альбом Nirvana</h3>
-                <p class="event-card__desc">Это третий альбом группы, выпущенный после смерти Курта Кобейна.</p>
+                <img class="event-card__img" src="images/event-nirvana.jpg" width="406" height="434" alt="Nirvana — обложка мероприятия">
+                <h3 class="event-card__title">Собираемся и слушаем альбом Nirvana. Nirvana</h3>
+                <p class="event-card__desc">Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.</p>
                 <p class="event-card__date">07.12.2026 | начало 18:00</p>
             </article>
 
             <article class="event-card">
-                <div class="event-card__img" style="background-color: #b22222; color: #fff; display: flex; align-items: center; justify-content: center; height: 200px; font-size: 20px; font-weight: bold;">STUFF YOU SHOULD KNOW</div>
+                <img class="event-card__img" src="images/event-podcast.jpg" width="406" height="434" alt="Обложка подкаста Stuff You Should Know">
                 <h3 class="event-card__title">Есть тема, нужно обсудить с HowStuffWorks</h3>
-                <p class="event-card__desc">Один из самых популярных подкастов в мире.</p>
+                <p class="event-card__desc">Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.</p>
                 <p class="event-card__date">14.12.2026 | начало 18:30</p>
             </article>
 
             <article class="event-card">
-                <div class="event-card__img" style="background-color: #ccc; height: 200px;"></div>
-                <h3 class="event-card__title">Вечер | The Best of Sade</h3>
-                <p class="event-card__desc">Музыка группы имеет эклектичный характер.</p>
+                <img class="event-card__img" src="images/event-sade.jpg" width="406" height="434" alt="Портрет Sade">
+                <h3 class="event-card__title"><a href="event.html">Вечер | The Best of Sade</a></h3>
+                <p class="event-card__desc">Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.</p>
                 <p class="event-card__date">16.12.2026 | начало 20:00</p>
             </article>
 
             <article class="event-card">
-                <div class="event-card__img" style="background-color: #8b0000; height: 200px;"></div>
+                <img class="event-card__img" src="images/event-exhibition.jpg" width="406" height="434" alt="Выставка в красном зале">
                 <h3 class="event-card__title">Выставка Малевича в Томске</h3>
-                <p class="event-card__desc">Самая полная выставка с 1988 года.</p>
+                <p class="event-card__desc">Это будет самая полная выставка с 1988 года, того времени, когда впервые заговорили о Малевиче. Экспозиция займёт два этажа павильона.</p>
                 <p class="event-card__date">23.12.2026 | начало 20:00</p>
             </article>
 
             <article class="event-card">
-                <div class="event-card__img" style="background-color: #ddd; height: 200px;"></div>
-                <h3 class="event-card__title">Мастер-класс по студийной съемке от Tatler</h3>
-                <p class="event-card__desc">Фотографы издания расскажут секреты съемки.</p>
+                <img class="event-card__img" src="images/event-photography.jpg" width="406" height="434" alt="Мастер-класс по студийной съемке">
+                <h3 class="event-card__title">Мастер — класс по студийной съемке от Tatler</h3>
+                <p class="event-card__desc">Фотографы издания расскажут, как им удается создавать потрясающие кадры и что может испортить весь процесс.</p>
                 <p class="event-card__date">25.12.2026 | начало 13:00</p>
             </article>
 
             <article class="event-card">
-                <div class="event-card__img" style="background-color: #333; height: 200px;"></div>
-                <h3 class="event-card__title">Концерт The Hatters</h3>
-                <p class="event-card__desc">Российская джипси-фолк-рок группа.</p>
+                <img class="event-card__img" src="images/event-hatters.jpg" width="406" height="434" alt="Концерт The Hatters">
+                <h3 class="event-card__title">Повеселимся на славу на концерте The Hatters</h3>
+                <p class="event-card__desc">Российская джипси-фолк-рок группа, основанная в 2016 году в Санкт-Петербурге. В основной состав группы входит Юрий Музыченко.</p>
                 <p class="event-card__date">27.12.2026 | начало 10:00</p>
             </article>
         </section>
 
-        <h2 class="section-title">ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ</h2>
+        <h2 class="section-title">Дополнительные услуги</h2>
 
         <section class="services-text">
             <p>Перед запуском проекта мы подготавливаем подробную смету и согласуем её с клиентом.</p>
