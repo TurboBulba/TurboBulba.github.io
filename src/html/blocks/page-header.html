@@ -3,12 +3,23 @@
         <a class="page-header__logo" href="index.html" aria-label="LENNI ART — главная">
             <img src="assets/images/logo.png" width="202" height="147" alt="">
         </a>
-        <nav class="page-header__nav" aria-label="Основная навигация">
+        <nav class="page-header__nav" id="site-nav" aria-label="Основная навигация">
             <a href="events.html" class="@@eventsClass">Мероприятия</a>
             <a href="index.html#blog">Блог</a>
             <a href="index.html#about" class="@@aboutClass">О нас</a>
             <a href="index.html#contacts">Контакты</a>
         </nav>
-        <button class="page-header__btn" type="button">Войти</button>
+        <div class="page-header__actions">
+            <button class="page-header__btn" type="button" aria-label="Войти">
+                <span>Войти</span>
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M4 22v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/>
+                </svg>
+            </button>
+            <button class="page-header__nav-toggle" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span>
+            </button>
+        </div>
     </div>
 </header>

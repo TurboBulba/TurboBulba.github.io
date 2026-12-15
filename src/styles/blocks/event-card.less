@@ -40,10 +40,39 @@
     }
 }
 
-@media (max-width: 700px) {
+@media @bw701 {
     .event-card {
         &__title, &__desc {
             min-height: 0;
         }
+    }
+}
+
+@media @bw1340 {
+    .events-grid .event-card__title {
+        min-height: 54px;
+        font-size: 20px;
+        line-height: 27px;
+    }
+}
+
+@media @bw1020 {
+    .events-grid .event-card__desc {
+        font-size: 14px;
+        line-height: 19px;
+    }
+}
+
+@media @bw768 {
+    .events-grid .event-card__title {
+        min-height: 44px;
+        font-size: 16px;
+        line-height: 22px;
+    }
+}
+
+@media @bw650 {
+    .events-grid .event-card__title, .events-grid .event-card__desc {
+        min-height: 0;
     }
 }
