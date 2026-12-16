@@ -1,0 +1,38 @@
+Задание 2.1. Основы JavaScript и оптимизация проекта
+
+1.
+Полный список в спецификации ECMAScript 2015 раздел 11.6.2:
+https://262.ecma-international.org/6.0/#sec-reserved-words
+
+2.
+1: 5
+2: university
+3: TUSUR
+
+3.
+9 > 8 - true
+"апельсин" > "банан" - false
+"4" > "24" → true
+undefined == null - true
+undefined === null - false
+
+4.
+let text = role == 'Студент' ? 'Привет'
+   : role == 'Преподаватель' ? 'Здравствуйте'
+    : role == '' ? 'Нет логина'
+    : '';
+
+5.
+"" + 2 + 0 - "20"
+"" - 1 + 0 - -1
+true + false - 1
+6 / "2" - 3
+"4" * "5" - 20
+22 + 1 + "px" - "23px"
+"$" + 3 + 7 - "$37"
+"5" - 2 - 3
+"7px" - 2 - NaN
+" -10 " + 5 - " -10 5"
+" -10 " - 5 - -15
+null + 1 - 1
+undefined + 1 - NaN
