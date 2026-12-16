@@ -1,7 +1,8 @@
 <article class="article-card" id="@@id">
     <a class="article-card__link" href="#@@id">
         <picture class="article-card__picture">
-            <img class="article-card__img" src="@@img" width="464" height="291" alt="@@alt">
+            <source type="image/webp" srcset="@@img-280.webp 280w, @@img.webp 464w" sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 788px) calc(100vw - 80px), (max-width: 1169px) 708px, (max-width: 1414px) calc(35vw - 28px), 467px">
+            <img class="article-card__img" src="@@img.jpg" srcset="@@img-280.jpg 280w, @@img.jpg 464w" sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 788px) calc(100vw - 80px), (max-width: 1169px) 708px, (max-width: 1414px) calc(35vw - 28px), 467px" width="464" height="291" alt="@@alt">
         </picture>
     </a>
     <div class="article-card__info">

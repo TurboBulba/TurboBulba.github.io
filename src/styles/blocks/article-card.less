@@ -92,11 +92,20 @@
         bottom: 30px;
     }
 
-    @media @bw1101 {
-        gap: 36px;
+    @media @bw1170 {
+        display: block;
+        max-width: 708px;
+        margin-inline: auto;
 
         &__info {
-            padding: 0 72px 0 0;
+            padding-top: 20px;
+        }
+    }
+
+    @media @bw1101 {
+
+        &__info {
+            padding: 20px 72px 0 0;
         }
 
         &__time {
@@ -115,8 +124,6 @@
     }
 
     @media @bw701 {
-        display: block;
-
         & + & {
             margin-top: 64px;
 
@@ -125,10 +132,6 @@
                 bottom: calc(100% + 32px);
                 left: 20px;
             }
-        }
-
-        &__info {
-            padding-top: 20px;
         }
 
         &__title {

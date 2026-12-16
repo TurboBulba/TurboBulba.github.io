@@ -15,7 +15,14 @@
                 <p class="event-venue">КАФЕ «ПТИЦА»</p>
             </div>
             <div class="event-info-center">
-                <div class="event-photo"></div>
+                <picture class="event-photo">
+                    <source type="image/webp"
+                        srcset="assets/images/events/event-sade-hero-280.webp 280w, assets/images/events/event-sade-hero-400.webp 400w, assets/images/events/event-sade-hero.webp 522w"
+                        sizes="(max-width: 562px) calc(100vw - 40px), (max-width: 700px) 522px, (max-width: 902px) calc(100vw - 380px), 522px">
+                    <img src="assets/images/events/event-sade-hero.jpg"
+                        srcset="assets/images/events/event-sade-hero-280.jpg 280w, assets/images/events/event-sade-hero-400.jpg 400w, assets/images/events/event-sade-hero.jpg 522w"
+                        sizes="(max-width: 562px) calc(100vw - 40px), (max-width: 700px) 522px, (max-width: 902px) calc(100vw - 380px), 522px" width="522" height="522" alt="Чёрно-белый портрет Sade">
+                </picture>
             </div>
             <div class="event-info-right">
                 <p class="event-time">20:00 <span>НАЧАЛО</span></p>

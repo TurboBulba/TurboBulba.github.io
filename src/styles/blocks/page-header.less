@@ -157,6 +157,10 @@ body:has(> .page-header) {
             display: block;
         }
 
+        &__btn:is(:hover, :focus-visible) {
+            color: @accent;
+        }
+
         &__nav-toggle span {
             width: 18px;
             height: 2px;

@@ -13,9 +13,9 @@
     max-width: 1334px;
     margin: 0 auto 40px;
     padding: 0 40px;
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) minmax(0, 522px) minmax(150px, 1fr);
     align-items: center;
-    justify-content: space-between;
 }
 
 .event-info-left, .event-info-right {
@@ -36,10 +36,13 @@
 }
 
 .event-photo {
-    background-color: #ccc;
-    width: 300px;
-    height: 300px;
-    margin: 0 auto;
+    display: block;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
 }
 
 @media @bw701 {
@@ -48,18 +51,13 @@
     }
 
     .event-info-block {
-        flex-direction: column;
+        grid-template-columns: minmax(0, 1fr);
         padding: 0 20px;
     }
 
     .event-info-center {
-        width: min(300px, 100%);
-    }
-
-    .event-photo {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 1;
+        width: min(522px, 100%);
+        justify-self: center;
     }
 }
 
